@@ -239,4 +239,5 @@ Contributions, ideas, and feedback are welcome. Please open an issue or submit a
 
 ## License
 
-This project is licensed under the MIT License.
+This project is licensed under the MIT Licensce.
+
