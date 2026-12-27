@@ -1,61 +1,243 @@
 # Beacon
+> AI-powered News Intelligence SaaS Platform
 
-> AI-powered news intelligence platform
+Beacon is an AI-powered SaaS platform that helps organizations monitor, analyze, and understand news in real time. By combining intelligent news aggregation with large language models, Beacon transforms information overload into concise, actionable insights.
 
-Beacon helps users monitor, organize and understand news from multiple sources. It collects articles from RSS feeds, analyzes them with a large language model, and presents summaries, sentiment and trends in a personalized dashboard.
+---
 
-This is a student-led, full-stack software engineering project built incrementally with AI assistance. Every feature is tested and documented before the next one starts.
+## Why Beacon?
 
-## Status
+Thousands of news articles are published every hour, making it difficult for businesses to stay informed about competitors, industries, and emerging trends.
 
-Beacon is in **Phase 0 (planning and foundation)**. Nothing below is implemented yet unless marked.
+Beacon automatically collects relevant news, analyzes it with AI, detects important developments, and delivers personalized intelligence through an intuitive dashboard.
 
-| Feature | Status |
-|---|---|
-| Repository and project structure | Done |
-| Backend and database | Planned (Phase 1) |
-| Frontend foundation | Planned (Phase 2) |
-| Authentication and topic preferences | Planned (Phase 3) |
-| RSS news ingestion | Planned (Phase 4) |
-| AI summaries, sentiment, key points | Planned (Phase 5) |
-| Search, filters, bookmarks | Planned (Phase 6) |
-| Analytics and daily briefings | Planned (Phase 7) |
-| Testing, CI/CD, deployment | Planned (Phase 8) |
+---
 
-## Planned features
+## Key Features
 
-- Aggregate articles from RSS feeds with deduplication
-- AI-generated summaries, key points, sentiment and categories
-- Keyword, company and industry monitoring
-- Search and filtering
-- Saved articles
-- User-triggered personalized briefings
-- Trend analytics from SQL aggregation
+### News Aggregation
+- Collect news from multiple trusted sources
+- Monitor companies, industries, and keywords
+- Real-time article updates
 
-## Tech stack
+### AI Intelligence
+- AI-powered article summaries
+- Key insight extraction
+- Sentiment analysis
+- Trend detection
+- Topic classification
 
-| Layer | Technologies |
-|---|---|
-| Frontend | React, TypeScript, Vite, Tailwind CSS, React Router, TanStack Query, Axios, Recharts |
-| Backend | Python, FastAPI, SQLAlchemy, Pydantic, Alembic |
-| Database | PostgreSQL |
-| Ingestion | Feedparser, HTTPX, APScheduler |
-| AI | One LLM provider (to be chosen in Phase 5) |
-| DevOps | Docker, Docker Compose, GitHub Actions, Pytest, Vitest, Ruff, ESLint |
+### Smart Search
+- Full-text search
+- Advanced filters
+- Company-specific monitoring
 
-## Repository structure
+### Personalized Dashboard
+- Daily news briefing
+- Trending topics
+- Saved searches
+- Bookmarked articles
+
+### Alerts
+- Breaking news notifications
+- Custom keyword alerts
+- Email digest (planned)
+
+### User Management
+- Secure authentication
+- User profiles
+- Role-based access (planned)
+
+---
+
+## Tech Stack
+
+### Frontend
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- React Query
+
+### Backend
+
+- FastAPI
+- SQLAlchemy
+- Pydantic
+- Alembic
+
+### Database
+
+- PostgreSQL
+- Redis (planned)
+
+### AI
+
+- OpenAI API
+- LangChain (planned)
+- Vector Database (planned)
+
+### Infrastructure
+
+- Docker
+- GitHub Actions
+- Nginx
+- AWS (planned)
+
+---
+
+## Repository Structure
 
 ```
-frontend/   React application
-backend/    FastAPI application
-docs/       Architecture, database, API docs and learning notes
-.github/    CI workflows
+frontend/
+backend/
+docs/
+design/
+infrastructure/
 ```
 
-## Getting started
+---
 
-Setup instructions will be added as each phase is completed.
+## Getting Started
+
+### Clone Repository
+
+```bash
+git clone https://github.com/<your-username>/beacon.git
+
+cd beacon
+```
+
+---
+
+### Backend
+
+```bash
+cd backend
+
+python -m venv venv
+```
+
+Activate the virtual environment.
+
+Install dependencies.
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the API server.
+
+```bash
+uvicorn app.main:app --reload
+```
+
+---
+
+### Frontend
+
+```bash
+cd frontend
+
+npm install
+
+npm run dev
+```
+
+---
+
+## Documentation
+
+Project documentation is available in the `docs` directory.
+
+- Architecture
+- Database Schema
+- API Design
+- Technical Decisions
+- Development Roadmap
+
+---
+
+## Project Roadmap
+
+### Phase 1 — Foundation
+
+- Repository setup
+- Frontend scaffold
+- Backend scaffold
+- PostgreSQL schema
+- Architecture design
+
+### Phase 2 — Core Platform
+
+- Authentication
+- News ingestion pipeline
+- Dashboard
+- Search
+- AI summaries
+
+### Phase 3 — Intelligence
+
+- Trend detection
+- Sentiment analysis
+- Topic clustering
+- Personalized recommendations
+
+### Phase 4 — Enterprise Features
+
+- Team workspaces
+- Alert system
+- Analytics
+- Admin dashboard
+
+### Phase 5 — Production
+
+- Docker
+- CI/CD
+- Cloud deployment
+- Monitoring
+- Performance optimization
+
+---
+
+## Architecture
+
+The architecture diagram is available in:
+
+```
+docs/architecture.png
+```
+
+---
+
+## Current Status
+
+🚧 Beacon is currently under active development.
+
+The project follows an iterative development approach with regular feature releases and documentation updates.
+
+---
+
+## Future Enhancements
+
+- Multi-language news support
+- AI-generated executive briefings
+- Predictive trend analysis
+- Slack and Microsoft Teams integrations
+- Mobile application
+- Public REST API
+- Browser extension
+
+---
+
+## Contributing
+
+Contributions, ideas, and feedback are welcome. Please open an issue or submit a pull request.
+
+---
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+This project is licensed under the MIT Licensce.
+
