@@ -22,4 +22,3 @@ class ArticleAnalysis(Base):
         DateTime(timezone=True), server_default=func.now()
     )
     model_name: Mapped[str] = mapped_column(String(100))
-    

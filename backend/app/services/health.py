@@ -9,4 +9,3 @@ def database_is_reachable(db: Session) -> bool:
         return True
     except SQLAlchemyError:
         return False
-    
