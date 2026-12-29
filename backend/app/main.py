@@ -1,10 +1,12 @@
 from fastapi import Depends, FastAPI, HTTPException, status
 from sqlalchemy.orm import Session
 
+from app.api.v1 import articles
 from app.database.session import get_db
 from app.services.health import database_is_reachable
 
 app = FastAPI(title="Beacon API", version="0.1.0")
+app.include_router(articles.router)
 
 
 @app.get("/api/v1/health")
