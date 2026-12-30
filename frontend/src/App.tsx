@@ -1,9 +1,17 @@
-function App() {
+import { Route, Routes } from 'react-router-dom'
+import DashboardPage from './features/dashboard/DashboardPage'
+import NewsPage from './features/news/NewsPage'
+import NotFoundPage from './features/news/NotFoundPage'
+import AppLayout from './layouts/AppLayout'
+
+export default function App() {
   return (
-    <div className="min-h-screen bg-slate-900 flex items-center justify-center">
-      <h1 className="text-4xl font-bold text-white">Beacon</h1>
-    </div>
+    <Routes>
+      <Route element={<AppLayout />}>
+        <Route index element={<DashboardPage />} />
+        <Route path="news" element={<NewsPage />} />
+        <Route path="*" element={<NotFoundPage />} />
+      </Route>
+    </Routes>
   )
 }
-
-export default App
